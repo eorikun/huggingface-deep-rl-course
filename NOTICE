@@ -1,0 +1,16 @@
+Hugging Face Deep RL Course - completed notebooks
+
+These notebooks are modified versions of the notebooks of the Hugging Face
+Deep Reinforcement Learning Course:
+  https://github.com/huggingface/deep-rl-class
+  Copyright Hugging Face, licensed under the Apache License, Version 2.0.
+
+Changes made (summarised; each notebook's first cell lists its own changes):
+- Exercise cells were completed.
+- Dependencies were pinned to versions that install on Python 3.12 (Google Colab).
+- Code was ported from the old `gym` API to `gymnasium` where needed
+  (Unit 4, Unit 8 Part 1) and adapted to newer library releases
+  (LunarLander-v3, PyTorch 2.6+ checkpoint loading, ale-py ROMs).
+- Small bug fixes (replay-video loops, JSON serialisation of numpy types).
+- Unit 7 has no official notebook; unit7.ipynb turns the course's
+  hands-on page into runnable cells.
